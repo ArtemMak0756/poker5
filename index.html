@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Poker Open Tour3</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<header class="site-header site-header--sport site-header--classic">
+  <div class="site-header__inner">
+
+    <div class="site-header__brand">
+      <a href="index.html" class="site-header__logo">
+        <span class="site-header__logo-title">Poker Open</span>
+        <span class="site-header__logo-subtitle">European Offline Tour</span>
+      </a>
+
+      <div class="site-header__meta">
+        <span class="site-header__season">Season 2025–2026</span>
+        <span class="site-header__status">Upcoming Stage</span>
+      </div>
+    </div>
+
+    <nav class="site-header__nav">
+      <a href="#about" class="site-header__nav-link">Overview</a>
+      <a href="#schedule" class="site-header__nav-link">Season Schedule</a>
+      <a href="#cities" class="site-header__nav-link">Host Cities</a>
+      <a href="#faq" class="site-header__nav-link">Regulations</a>
+    </nav>
+
+    <button class="site-header__burger" id="burgerToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+<div class="site-header__mobile">
+  <button class="site-header__close">
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="site-header__mobile-head">
+    <span class="site-header__logo-title">Poker Open</span>
+    <span class="site-header__season">Season 2025–2026</span>
+  </div>
+
+  <nav class="site-header__mobile-nav">
+    <a href="#about" class="site-header__mobile-link">Overview</a>
+    <a href="#schedule" class="site-header__mobile-link">Season Schedule</a>
+    <a href="#cities" class="site-header__mobile-link">Host Cities</a>
+    <a href="#faq" class="site-header__mobile-link">Regulations</a>
+  </nav>
+</div>
+
+
+<main>
+  <section class="main-hero main-hero--elite">
+    <div class="main-hero__inner">
+
+      <div class="main-hero__layout">
+
+        <div class="main-hero__content">
+
+          <div class="main-hero__top">
+            <span class="main-hero__season">Season 2025–2026</span>
+            <span class="main-hero__divider"></span>
+            <span class="main-hero__tour">Poker Open Tour</span>
+          </div>
+
+          <h1 class="main-hero__title">
+            Worldwide Poker Tournament Series · 2025–2026
+          </h1>
+
+          <div class="main-hero__metrics">
+            <div class="main-hero__metric">
+              <span class="main-hero__metric-label">Next Stop</span>
+              <span class="main-hero__metric-value">Cannes · December 16</span>
+            </div>
+
+            <div class="main-hero__metric">
+              <span class="main-hero__metric-label">Tour Format</span>
+              <span class="main-hero__metric-value">Offline Competitive Series</span>
+            </div>
+
+            <div class="main-hero__metric">
+              <span class="main-hero__metric-label">Confirmed Stages</span>
+              <span class="main-hero__metric-value">6 Locations</span>
+            </div>
+          </div>
+
+          <a href="#schedule" class="main-hero__btn">
+            View Full Schedule
+          </a>
+
+        </div>
+
+        <div class="main-hero__visual">
+          <div class="main-hero__frame">
+            <img src="./images/hero-imge.png" alt="" class="main-hero__image">
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="info-section info-section--elite" id="about">
+    <div class="info-section__inner">
+
+      <div class="info-section__head">
+        <span class="info-section__eyebrow">Tour Platform</span>
+        <h2 class="info-section__title">Platform Overview</h2>
+        <p class="info-section__subtitle">
+          A centralized information hub covering all major Poker Open offline tour stages across Europe.
+        </p>
+      </div>
+
+      <div class="info-section__grid">
+
+        <div class="info-section__notes">
+          <div class="info-note">
+            <span class="info-note__index">01</span>
+            <p class="info-note__text">
+              This platform aggregates verified tour-related information for players, travelers and poker enthusiasts.
+              All data is sourced exclusively from official announcements.
+            </p>
+          </div>
+
+          <div class="info-note">
+            <span class="info-note__index">02</span>
+            <p class="info-note__text">
+              The service operates independently and does not facilitate registration, participation or gaming activities.
+              Its purpose is informational coverage only.
+            </p>
+          </div>
+        </div>
+
+        <div class="info-section__features">
+
+          <div class="info-feature">
+            <h3 class="info-feature__title">Live Event Tracking</h3>
+            <p class="info-feature__text">
+              Official schedules, formats and confirmed updates published throughout the active season.
+            </p>
+          </div>
+
+          <div class="info-feature">
+            <h3 class="info-feature__title">Host City Profiles</h3>
+            <p class="info-feature__text">
+              Structured city overviews, venues and essential information for each tour destination.
+            </p>
+          </div>
+
+          <div class="info-feature">
+            <h3 class="info-feature__title">Season Data Structure</h3>
+            <p class="info-feature__text">
+              Clear breakdown of stages, formats and key tour metrics across the full season timeline.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="events-section events-section--elite" id="schedule">
+    <div class="events-section__inner">
+
+      <header class="events-section__head">
+        <span class="events-section__eyebrow">Season Calendar</span>
+        <h2 class="events-section__title">Tour Schedule 2025–2026</h2>
+        <p class="events-section__subtitle">
+          Official list of confirmed Poker Open offline tour stages.
+        </p>
+      </header>
+
+      <div class="events-section__summary">
+        <div class="events-summary">
+          <span class="events-summary__label">Season Status</span>
+          <span class="events-summary__value">Active · 6 Stages</span>
+        </div>
+
+        <div class="events-summary">
+          <span class="events-summary__label">Next Stage</span>
+          <span class="events-summary__value">Cannes · December 16</span>
+        </div>
+      </div>
+
+      <div class="events-section__timeline">
+
+        <article class="event-stage">
+          <div class="event-stage__index">01</div>
+
+          <div class="event-stage__content">
+            <h3 class="event-stage__title">Poker Open Philadelphia</h3>
+            <p class="event-stage__location">Philadelphia, USA</p>
+
+            <div class="event-stage__meta">
+              <span class="event-stage__meta-item">April 21–27, 2025</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Offline Stage</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Main Series</span>
+            </div>
+          </div>
+
+          <div class="event-stage__media">
+            <img src="images/ept-image1.png" alt="" class="event-stage__image">
+          </div>
+
+          <div class="event-stage__side">
+            <span class="event-stage__status">Upcoming</span>
+            <a href="philadelphia.html" class="event-stage__action">
+              <span class="event-stage__action-text">Stage Details</span>
+              <span class="event-stage__action-icon">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="event-stage">
+          <div class="event-stage__index">02</div>
+
+          <div class="event-stage__content">
+            <h3 class="event-stage__title">Poker Open Malaga</h3>
+            <p class="event-stage__location">Malaga, Spain</p>
+
+            <div class="event-stage__meta">
+              <span class="event-stage__meta-item">June 16–22, 2025</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Offline Stage</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Main Series</span>
+            </div>
+          </div>
+
+          <div class="event-stage__media">
+            <img src="images/ept-image2.png" alt="" class="event-stage__image">
+          </div>
+
+          <div class="event-stage__side">
+            <span class="event-stage__status">Upcoming</span>
+            <a href="malaga.html" class="event-stage__action">
+              <span class="event-stage__action-text">Stage Details</span>
+              <span class="event-stage__action-icon">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="event-stage">
+          <div class="event-stage__index">03</div>
+
+          <div class="event-stage__content">
+            <h3 class="event-stage__title">Poker Open Maryland</h3>
+            <p class="event-stage__location">Maryland, USA</p>
+
+            <div class="event-stage__meta">
+              <span class="event-stage__meta-item">October 19–26, 2025</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Offline Stage</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Main Series</span>
+            </div>
+          </div>
+
+          <div class="event-stage__media">
+            <img src="images/ept-image3.png" alt="" class="event-stage__image">
+          </div>
+
+          <div class="event-stage__side">
+            <span class="event-stage__status">Upcoming</span>
+            <a href="maryland.html" class="event-stage__action">
+              <span class="event-stage__action-text">Stage Details</span>
+              <span class="event-stage__action-icon">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="event-stage">
+          <div class="event-stage__index">04</div>
+
+          <div class="event-stage__content">
+            <h3 class="event-stage__title">Poker Open Manchester</h3>
+            <p class="event-stage__location">Manchester, United Kingdom</p>
+
+            <div class="event-stage__meta">
+              <span class="event-stage__meta-item">October 20-26, 2025</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Offline Stage</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Main Series</span>
+            </div>
+          </div>
+
+          <div class="event-stage__media">
+            <img src="images/ept-image4.png" alt="" class="event-stage__image">
+          </div>
+
+          <div class="event-stage__side">
+            <span class="event-stage__status">Upcoming</span>
+            <a href="manchester.html" class="event-stage__action">
+              <span class="event-stage__action-text">Stage Details</span>
+              <span class="event-stage__action-icon">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="event-stage">
+          <div class="event-stage__index">05</div>
+
+          <div class="event-stage__content">
+            <h3 class="event-stage__title">Poker Open Cannes</h3>
+            <p class="event-stage__location">Cannes, France</p>
+
+            <div class="event-stage__meta">
+              <span class="event-stage__meta-item">December 16-21, 2025</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Offline Stage</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Main Series</span>
+            </div>
+          </div>
+
+          <div class="event-stage__media">
+            <img src="images/ept-image5.png" alt="" class="event-stage__image">
+          </div>
+
+          <div class="event-stage__side">
+            <span class="event-stage__status">Upcoming</span>
+            <a href="cannes.html" class="event-stage__action">
+              <span class="event-stage__action-text">Stage Details</span>
+              <span class="event-stage__action-icon">→</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="event-stage">
+          <div class="event-stage__index">06</div>
+
+          <div class="event-stage__content">
+            <h3 class="event-stage__title">Poker Open Campione</h3>
+            <p class="event-stage__location">Campione, Italy</p>
+
+            <div class="event-stage__meta">
+              <span class="event-stage__meta-item">January 23-February 1, 2026</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Offline Stage</span>
+              <span class="event-stage__meta-sep">•</span>
+              <span class="event-stage__meta-item">Main Series</span>
+            </div>
+          </div>
+
+          <div class="event-stage__media">
+            <img src="images/ept-image6.png" alt="" class="event-stage__image">
+          </div>
+
+          <div class="event-stage__side">
+            <span class="event-stage__status">Upcoming</span>
+            <a href="campione.html" class="event-stage__action">
+              <span class="event-stage__action-text">Stage Details</span>
+              <span class="event-stage__action-icon">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="essentials essentials--elite">
+    <div class="essentials__inner">
+
+      <div class="essentials__layout">
+
+
+
+        <div class="essentials__content">
+          <header class="essentials__head">
+            <span class="essentials__eyebrow">Tour Framework</span>
+            <h2 class="essentials__title">Tour Essentials</h2>
+            <p class="essentials__subtitle">
+              Core principles defining the structure, flow and identity of the Poker Open live tour.
+            </p>
+
+            <div class="essentials__season">
+              <span class="essentials__season-label">Active Season</span>
+              <span class="essentials__season-value">2025–2026</span>
+            </div>
+          </header>
+          <div class="essentials__grid">
+
+            <article class="essential-card">
+              <div class="essential-card__index">01</div>
+              <h3 class="essential-card__title">Global Circuit</h3>
+              <p class="essential-card__text">
+                A structured international tour built around premium venues and standardized competitive formats.
+              </p>
+            </article>
+
+            <article class="essential-card">
+              <div class="essential-card__index">02</div>
+              <h3 class="essential-card__title">Iconic Destinations</h3>
+              <p class="essential-card__text">
+                Carefully selected cities across Europe offering unique atmospheres and seasonal character.
+              </p>
+            </article>
+
+            <article class="essential-card">
+              <div class="essential-card__index">03</div>
+              <h3 class="essential-card__title">Festival Structure</h3>
+              <p class="essential-card__text">
+                Multi-day schedules with diverse event categories designed for balanced competitive progression.
+              </p>
+            </article>
+
+          </div>
+
+        </div>
+
+        <div class="essentials__article">
+          <p>
+            The Poker Open Tour blends structured competition with destination-driven identity, creating
+            a consistent seasonal experience across all host cities.
+          </p>
+          <p>
+            Each stop contributes to the overall narrative of the season, combining strategic depth,
+            live atmosphere and cultural context within a unified tour framework.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="destinations destinations--elite" id="cities">
+    <div class="destinations__inner">
+
+      <header class="destinations__head">
+        <span class="destinations__eyebrow">Host Cities</span>
+        <h2 class="destinations__title">Tour Destinations</h2>
+        <p class="destinations__subtitle">
+          Official host cities defining the atmosphere and geographic identity of the Poker Open Tour.
+        </p>
+      </header>
+
+      <div class="destinations__grid">
+
+        <article class="destination-card destination-card--wide">
+          <div class="destination-card__media">
+            <img src="images/Malaga.png" alt="" class="destination-card__image">
+          </div>
+          <div class="destination-card__body">
+            <span class="destination-card__index">01</span>
+            <h3 class="destination-card__title">Malaga</h3>
+            <span class="destination-card__meta">Spain · Summer Stage</span>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="destination-card__media">
+            <img src="images/Campione.png" alt="" class="destination-card__image">
+          </div>
+          <div class="destination-card__body">
+            <span class="destination-card__index">02</span>
+            <h3 class="destination-card__title">Campione</h3>
+            <span class="destination-card__meta">Italy · Winter Stage</span>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="destination-card__media">
+            <img src="images/Cannes.png" alt="" class="destination-card__image">
+          </div>
+          <div class="destination-card__body">
+            <span class="destination-card__index">03</span>
+            <h3 class="destination-card__title">Cannes</h3>
+            <span class="destination-card__meta">France · Final Stage</span>
+          </div>
+        </article>
+
+        <article class="destination-card destination-card--wide">
+          <div class="destination-card__media">
+            <img src="images/Maryland.png" alt="" class="destination-card__image">
+          </div>
+          <div class="destination-card__body">
+            <span class="destination-card__index">04</span>
+            <h3 class="destination-card__title">Maryland</h3>
+            <span class="destination-card__meta">USA · Autumn Stage</span>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="destination-card__media">
+            <img src="images/Manchester.png" alt="" class="destination-card__image">
+          </div>
+          <div class="destination-card__body">
+            <span class="destination-card__index">05</span>
+            <h3 class="destination-card__title">Manchester</h3>
+            <span class="destination-card__meta">United Kingdom · Autumn Stage</span>
+          </div>
+        </article>
+
+        <article class="destination-card">
+          <div class="destination-card__media">
+            <img src="images/Philadelphia.png" alt="" class="destination-card__image">
+          </div>
+          <div class="destination-card__body">
+            <span class="destination-card__index">06</span>
+            <h3 class="destination-card__title">Philadelphia</h3>
+            <span class="destination-card__meta">USA · Spring Stage</span>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="faq-block faq-block--elite" id="faq">
+    <div class="faq-block__inner">
+
+      <div class="faq-block__layout">
+
+        <header class="faq-block__head">
+          <span class="faq-block__eyebrow">Information</span>
+          <h2 class="faq-block__title">FAQ & Regulations</h2>
+          <p class="faq-block__subtitle">
+            Official clarifications regarding platform purpose, tour structure and information policies.
+          </p>
+        </header>
+
+        <div class="faq-block__list">
+
+          <article class="faq-item">
+            <button class="faq-item__toggle">
+              <span class="faq-item__question">What is this live tour?</span>
+              <span class="faq-item__indicator"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>
+                The Poker Open Tour is a structured series of international offline events featuring
+                standardized formats, curated venues and multi-stage seasonal progression.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__toggle">
+              <span class="faq-item__question">Is this an official tournament website?</span>
+              <span class="faq-item__indicator"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>
+                No. This platform operates independently and provides informational coverage only,
+                including schedules, destinations and verified summaries.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__toggle">
+              <span class="faq-item__question">Can I register for events here?</span>
+              <span class="faq-item__indicator"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>
+                Registration and participation are managed exclusively by official event organizers.
+                This website does not process applications or handle player enrollment.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__toggle">
+              <span class="faq-item__question">How frequently is information updated?</span>
+              <span class="faq-item__indicator"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>
+                Event schedules, city details and seasonal updates are revised regularly based on
+                official announcements and verified changes.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__toggle">
+              <span class="faq-item__question">Is there an age requirement?</span>
+              <span class="faq-item__indicator"></span>
+            </button>
+            <div class="faq-item__panel">
+              <p>
+                This platform and all related tour information are intended for individuals aged 21 and above.
+                Users below this age must not access the service.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer site-footer--elite">
+  <div class="site-footer__inner">
+
+    <div class="site-footer__top">
+
+      <div class="site-footer__brand">
+        <span class="site-footer__logo">Poker Open Tour</span>
+        <span class="site-footer__tagline">European Offline Series · 2025–2026</span>
+      </div>
+
+      <div class="site-footer__badges">
+        <a href="https://www.nhfournier.es/en/" target="_blank">
+          <img src="./images/link3-1.png" alt="">
+        </a>
+
+        <img src="./images/link2.png" alt="RG Check">
+
+        <a href="https://responsiblegambling.org/for-industry/rg-check-accreditation/" target="_blank">
+          <img src="./images/link3.png" alt="Fournier">
+        </a>
+      </div>
+
+    </div>
+
+    <div class="site-footer__grid">
+
+      <div class="site-footer__section site-footer__section--links">
+        <h3 class="site-footer__title">About</h3>
+        <ul class="site-footer__list">
+          <li><a href="security.html">Security & Integrity</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="rules.html">Tournament Rules</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__section site-footer-footer__section--legal">
+        <p class="site-footer__copy">
+          © 2025 Rational Intellectual Holdings Limited. All rights reserved.<br>
+          Global Poker Tours Limited, Douglas Bay Complex, King Edward Road,
+          Onchan, Isle of Man IM3 1DZ.
+          <a href="https://www.begambleaware.org" target="_blank">www.begambleaware.org</a>
+        </p>
+
+        <p class="site-footer__policies">
+          <a href="cookie.html">Cookie Policy</a>
+          <span class="site-footer__separator">|</span>
+          <a href="#">Privacy Preferences</a>
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+
+
+<div class="consent-bar" id="cookieBanner">
+  <div class="consent-bar__inner">
+
+    <div class="consent-bar__content">
+      <p class="consent-bar__text">
+        We use cookies to improve your browsing experience, analyze traffic, and
+        ensure essential site functionality. By staying on this website, you agree
+        to our use of cookies.
+        <a href="cookie.html">Learn more</a>
+      </p>
+    </div>
+
+    <div class="consent-bar__actions">
+      <button class="consent-btn consent-btn--secondary" id="cookieDecline">
+        Essential Only
+      </button>
+      <button class="consent-btn consent-btn--primary" id="cookieAccept">
+        Accept All
+      </button>
+    </div>
+
+  </div>
+</div>
+<div class="verify-age" id="ageOverlay">
+  <div class="verify-age__panel">
+
+    <div class="verify-age__badge">21+</div>
+
+    <h2 class="verify-age__title">
+      Age Verification Required
+    </h2>
+
+    <p class="verify-age__desc">
+      This website provides information intended exclusively for users aged 21 and above.
+      Please confirm your eligibility to continue.
+    </p>
+
+    <div class="verify-age__actions">
+      <button class="verify-btn verify-btn--confirm" id="ageConfirm">
+        I confirm I am 21+
+      </button>
+
+      <button class="verify-btn verify-btn--decline" id="ageDecline">
+        I am under 21
+      </button>
+    </div>
+
+    <p class="verify-age__note">
+      Access to this website is restricted in accordance with applicable regulations.
+    </p>
+
+  </div>
+</div>
+
+
+<script>
+  const chaos = document.querySelector('.main-hero__chaos');
+
+  let chaosLevel = 1;
+  let target = { x: 0, y: 0, z: 0, rx: 0, ry: 0 };
+
+  function randomizeTarget() {
+    target.x = (Math.random() - 0.5) * 18 * chaosLevel;
+    target.y = (Math.random() - 0.5) * 18 * chaosLevel;
+    target.z = (Math.random() - 0.5) * 40 * chaosLevel;
+    target.rx = (Math.random() - 0.5) * 10 * chaosLevel;
+    target.ry = (Math.random() - 0.5) * 10 * chaosLevel;
+  }
+
+  let current = { x: 0, y: 0, z: 0, rx: 0, ry: 0 };
+
+  function animateChaos() {
+    current.x += (target.x - current.x) * 0.04;
+    current.y += (target.y - current.y) * 0.04;
+    current.z += (target.z - current.z) * 0.04;
+    current.rx += (target.rx - current.rx) * 0.04;
+    current.ry += (target.ry - current.ry) * 0.04;
+
+    chaos.style.transform = `
+        translate3d(${current.x}px, ${current.y}px, ${current.z}px)
+        rotateX(${current.rx}deg)
+        rotateY(${current.ry}deg)
+    `;
+
+    requestAnimationFrame(animateChaos);
+  }
+
+  setInterval(randomizeTarget, 600);
+  animateChaos();
+
+  chaos.addEventListener('mouseenter', () => {
+    chaosLevel = 1.8;
+  });
+
+  chaos.addEventListener('mouseleave', () => {
+    chaosLevel = 1;
+  });
+</script>
+
+
+<script src="main.js"></script>
+</body>
+</html>
